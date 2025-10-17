@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <article data-testid="test-profile-card">
+        <figure>
+            <img data-testid="test-user-avatar" src="/images/img.jpg" alt=" user portrait">
+            <figcaption>
+                <label for="avatar-input">Change Avatar:</label>
+                <input id="avatar-input" type="file" accept="image/*">
+            </figcaption>
+        </figure>
+        <div class="content">
+            <header>
+                <h1 data-testid="test-user-name"> Emmanuel Iliya</h1>
+            </header>
+            <section aria-label="Biography">
+                <p data-testid="test-user-bio">
+                    Frontend Developer passionate about building responsive, accessible, and visually dynamic web
+                    experiences.
+                </p>
+            </section>
+
+            <section aria-label="Current time">
+                <strong> Current Time (ms):</strong>
+                <span data-testid="test-user-time"> </span>
+
+            </section>
+            <nav aria-label="Social links" data-testid="test-user-social-links" id="time">
+                <ul>
+                    <li><a data-testid="test-user-social-twitter" href="" target="_blank"
+                            rel="noopener noreferrer">Twitter</a></li>
+                    <li><a data-testid="test-user-social-Github" href="" target="_blank" rel="noopener noreferrer">
+                            GitHub</a></li>
+                    <li><a data-testid="test-user-social-linkdin" href="" target="_blank" rel="noopener noreferrer">
+                            Linkdin</a></li>
+                    <li><a data-testid="test-user-social-discord" href="" target="_blank"
+                            rel="noopener noreferrer">Discord</a></li>
+                </ul>
+            </nav>
+            <section aria-label="Hobbies">
+                <h2>Hobbies</h2>
+                <ul data-testid="test-user-hobbies">
+                    <li>Researching</li>
+                    <li>Hiking</li>
+                </ul>
+            </section>
+            <section aria-label="Dislikes">
+                <h2>Dislikes</h2>
+                <ul data-testid="test-user-dislikes">
+                    <li>Noies</li>
+                </ul>
+            </section>
+        </div>
+    </article>
+    <script src="./index.js"></script>
+</body>
+
+</html>
